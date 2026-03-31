@@ -5,7 +5,7 @@
 #   or: bash scripts/lambda-setup.sh
 set -euo pipefail
 
-REPO_URL="${REPO_URL:-git@github.com:YOUR_USERNAME/cutedsl-puzzles.git}"
+REPO_URL="${REPO_URL:-git@github.com:xiayan0118/cutedsl-puzzles.git}"
 
 echo "=== CuTeDSL-Puzzles Lambda Setup ==="
 
