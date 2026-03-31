@@ -1,0 +1,13 @@
+[project]
+name = "cutedsl-puzzles"
+version = "0.1.0"
+description = "Progressive puzzles teaching NVIDIA CuTeDSL from hello world to fused multi-head attention"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.12"
+dependencies = [
+    "nvidia-cutlass-dsl",
+    "torch",
+    "numpy",
+    "pytest",
+]
